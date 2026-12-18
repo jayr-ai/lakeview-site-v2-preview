@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/jayvee/Documents/ds-work/lakeview-site-v2",
+  "configFile": null,
+  "mode": "development",
+  "pid": 76931,
+  "startTime": "darwin:Fri Dec 18 08:28:56 2026",
+  "urls": {
+    "local": [
+      "http://127.0.0.1:5220/"
+    ],
+    "network": []
+  }
+}
